@@ -1,0 +1,18 @@
+{
+  "categories": [
+    { "id": "electronics", "name": "Electronics", "icon": "laptop", "color": "#3B82F6" },
+    { "id": "phones", "name": "Phones & tablets", "icon": "phone-portrait", "color": "#8B5CF6" },
+    { "id": "appliances", "name": "Appliances", "icon": "snow", "color": "#0EA5E9" },
+    { "id": "kitchen", "name": "Kitchen", "icon": "restaurant", "color": "#F97316" },
+    { "id": "furniture", "name": "Furniture", "icon": "bed", "color": "#A16207" },
+    { "id": "tools", "name": "Tools", "icon": "construct", "color": "#64748B" },
+    { "id": "vehicles", "name": "Vehicles & bikes", "icon": "bicycle", "color": "#10B981" },
+    { "id": "clothing", "name": "Clothing & watches", "icon": "watch", "color": "#EC4899" },
+    { "id": "other", "name": "Other", "icon": "cube", "color": "#94A3B8" }
+  ],
+  "onboarding": [
+    { "icon": "shield-checkmark", "title": "Every warranty in one place", "body": "Record what you bought, where and when, plus the serial number and how long it’s covered." },
+    { "icon": "document-attach", "title": "Receipts that don’t fade", "body": "Photograph receipts and warranty cards or attach PDFs. They’re stored privately on this device." },
+    { "icon": "notifications", "title": "Know before it expires", "body": "Get a reminder before coverage ends so you can claim a repair in time." }
+  ]
+}
